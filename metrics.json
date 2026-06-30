@@ -1,0 +1,857 @@
+[
+    {
+        "model": "minilm",
+        "accuracy": 0.9,
+        "macro_f1": 0.8181818181818182,
+        "param_count_M": 22.770966,
+        "size_mb": 87.56794261932373,
+        "cold_start": {
+            "model_load_s": 0.4362430999899516,
+            "first_inference_ms": 7.539500002167188
+        },
+        "memory": {
+            "baseline_rss_mb": 363.33203125,
+            "peak_rss_mb": 437.375,
+            "available": true
+        },
+        "latency_forward_cpu": {
+            "mean_ms": 8.148697999858996,
+            "std_ms": 0.9298062586143683,
+            "min_ms": 6.475100002717227,
+            "p50_ms": 8.015649997105356,
+            "p90_ms": 9.385149997251574,
+            "p95_ms": 9.534035006072372,
+            "p99_ms": 9.87235400796635,
+            "max_ms": 9.927199993398972
+        },
+        "latency_end_to_end": {
+            "mean_ms": 7.509379999537487,
+            "std_ms": 1.9343998581754844,
+            "min_ms": 6.5821000025607646,
+            "p50_ms": 7.108999998308718,
+            "p90_ms": 7.901390004553832,
+            "p95_ms": 8.040639995306265,
+            "p99_ms": 14.75077899114692,
+            "max_ms": 20.75959999638144
+        },
+        "latency_by_threads": {
+            "1_threads": {
+                "mean_ms": 11.54799000166046,
+                "std_ms": 0.5815942539537441,
+                "min_ms": 10.630699995090254,
+                "p50_ms": 11.45100000576349,
+                "p90_ms": 12.251979997381568,
+                "p95_ms": 12.449099998048041,
+                "p99_ms": 12.60440799756907,
+                "max_ms": 12.637699997867458
+            },
+            "2_threads": {
+                "mean_ms": 9.219019999727607,
+                "std_ms": 0.5082433872719765,
+                "min_ms": 8.7228999909712,
+                "p50_ms": 9.113599997363053,
+                "p90_ms": 9.537970005476382,
+                "p95_ms": 9.765235001395922,
+                "p99_ms": 11.066590006666958,
+                "max_ms": 11.565100008738227
+            },
+            "4_threads": {
+                "mean_ms": 7.087743333734882,
+                "std_ms": 2.4268789414329848,
+                "min_ms": 6.312700003036298,
+                "p50_ms": 6.580900007975288,
+                "p90_ms": 7.002949991147034,
+                "p95_ms": 7.126159997278592,
+                "p99_ms": 16.360281998786387,
+                "max_ms": 20.114099999773316
+            }
+        },
+        "latency_vs_seqlen": {
+            "8": {
+                "mean_ms": 6.994544999906793,
+                "p95_ms": 7.746725011384115
+            },
+            "32": {
+                "mean_ms": 8.749065001757117,
+                "p95_ms": 9.7454450049554
+            },
+            "64": {
+                "mean_ms": 11.215524999715853,
+                "p95_ms": 12.167515004693996
+            },
+            "128": {
+                "mean_ms": 17.226410001603654,
+                "p95_ms": 19.01290500536561
+            }
+        },
+        "throughput_samples_sec": 185.0657149898682,
+        "quantized_int8": {
+            "available": true,
+            "size_mb_estimated": 55.99162292480469,
+            "accuracy": 0.9,
+            "macro_f1": 0.8181818181818182,
+            "latency_end_to_end": {
+                "mean_ms": 13.020855999202468,
+                "std_ms": 2.420757738798224,
+                "min_ms": 10.784199999761768,
+                "p50_ms": 12.721750004857313,
+                "p90_ms": 14.268869991065003,
+                "p95_ms": 14.685224999993807,
+                "p99_ms": 22.13053999745168,
+                "max_ms": 28.384899997035973
+            }
+        },
+        "predictions": [
+            {
+                "text": "what is the weather going to be like today",
+                "true_intent": "weather",
+                "predicted_intent": "weather",
+                "correct": true
+            },
+            {
+                "text": "set an alarm for 7 in the morning",
+                "true_intent": "alarm",
+                "predicted_intent": "alarm",
+                "correct": true
+            },
+            {
+                "text": "book me a flight to new york next friday",
+                "true_intent": "book_flight",
+                "predicted_intent": "book_flight",
+                "correct": true
+            },
+            {
+                "text": "i need to reserve a hotel room for two nights",
+                "true_intent": "book_hotel",
+                "predicted_intent": "book_hotel",
+                "correct": true
+            },
+            {
+                "text": "how much money is in my checking account",
+                "true_intent": "balance",
+                "predicted_intent": "balance",
+                "correct": true
+            },
+            {
+                "text": "transfer five hundred dollars to my savings",
+                "true_intent": "transfer",
+                "predicted_intent": "transfer",
+                "correct": true
+            },
+            {
+                "text": "play some music please",
+                "true_intent": "play_music",
+                "predicted_intent": "play_music",
+                "correct": true
+            },
+            {
+                "text": "skip to the next song",
+                "true_intent": "next_song",
+                "predicted_intent": "next_song",
+                "correct": true
+            },
+            {
+                "text": "tell me a joke",
+                "true_intent": "tell_joke",
+                "predicted_intent": "tell_joke",
+                "correct": true
+            },
+            {
+                "text": "what time is it right now",
+                "true_intent": "time",
+                "predicted_intent": "time",
+                "correct": true
+            },
+            {
+                "text": "start a timer for ten minutes",
+                "true_intent": "timer",
+                "predicted_intent": "timer",
+                "correct": true
+            },
+            {
+                "text": "what is the exchange rate for euros",
+                "true_intent": "exchange_rate",
+                "predicted_intent": "exchange_rate",
+                "correct": true
+            },
+            {
+                "text": "my credit card was declined at the store",
+                "true_intent": "card_declined",
+                "predicted_intent": "card_declined",
+                "correct": true
+            },
+            {
+                "text": "the airline lost my luggage",
+                "true_intent": "lost_luggage",
+                "predicted_intent": "lost_luggage",
+                "correct": true
+            },
+            {
+                "text": "remind me to call my mom tonight",
+                "true_intent": "reminder",
+                "predicted_intent": "reminder_update",
+                "correct": false
+            },
+            {
+                "text": "how can i improve my credit score",
+                "true_intent": "improve_credit_score",
+                "predicted_intent": "improve_credit_score",
+                "correct": true
+            },
+            {
+                "text": "what is the meaning of life",
+                "true_intent": "meaning_of_life",
+                "predicted_intent": "meaning_of_life",
+                "correct": true
+            },
+            {
+                "text": "are you a robot or a real person",
+                "true_intent": "are_you_a_bot",
+                "predicted_intent": "are_you_a_bot",
+                "correct": true
+            },
+            {
+                "text": "what is your name",
+                "true_intent": "what_is_your_name",
+                "predicted_intent": "what_is_your_name",
+                "correct": true
+            },
+            {
+                "text": "translate good morning into spanish",
+                "true_intent": "translate",
+                "predicted_intent": "translate",
+                "correct": true
+            },
+            {
+                "text": "how many calories are in a banana",
+                "true_intent": "calories",
+                "predicted_intent": "calories",
+                "correct": true
+            },
+            {
+                "text": "give me directions to the airport",
+                "true_intent": "directions",
+                "predicted_intent": "directions",
+                "correct": true
+            },
+            {
+                "text": "cancel my dinner reservation",
+                "true_intent": "cancel_reservation",
+                "predicted_intent": "cancel_reservation",
+                "correct": true
+            },
+            {
+                "text": "make a reservation at an italian restaurant",
+                "true_intent": "restaurant_reservation",
+                "predicted_intent": "accept_reservations",
+                "correct": false
+            },
+            {
+                "text": "flip a coin for me",
+                "true_intent": "flip_coin",
+                "predicted_intent": "flip_coin",
+                "correct": true
+            },
+            {
+                "text": "roll the dice",
+                "true_intent": "roll_dice",
+                "predicted_intent": "roll_dice",
+                "correct": true
+            },
+            {
+                "text": "how is the traffic on my way home",
+                "true_intent": "traffic",
+                "predicted_intent": "traffic",
+                "correct": true
+            },
+            {
+                "text": "freeze my account immediately",
+                "true_intent": "freeze_account",
+                "predicted_intent": "freeze_account",
+                "correct": true
+            },
+            {
+                "text": "i need to report my card as lost",
+                "true_intent": "report_lost_card",
+                "predicted_intent": "damaged_card",
+                "correct": false
+            },
+            {
+                "text": "what is the gas mileage of my car",
+                "true_intent": "mpg",
+                "predicted_intent": "mpg",
+                "correct": true
+            }
+        ]
+    },
+    {
+        "model": "distilbert",
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.875,
+        "param_count_M": 67.068822,
+        "size_mb": 256.550874710083,
+        "cold_start": {
+            "model_load_s": 0.16888130000734236,
+            "first_inference_ms": 22.393599996576086
+        },
+        "memory": {
+            "baseline_rss_mb": 363.33203125,
+            "peak_rss_mb": 691.15625,
+            "available": true
+        },
+        "latency_forward_cpu": {
+            "mean_ms": 22.07713200012222,
+            "std_ms": 1.950834534994224,
+            "min_ms": 19.516500004101545,
+            "p50_ms": 21.84049999777926,
+            "p90_ms": 23.03470000770176,
+            "p95_ms": 23.60449501138646,
+            "p99_ms": 33.45377799298149,
+            "max_ms": 34.520799992606044
+        },
+        "latency_end_to_end": {
+            "mean_ms": 19.557029999268707,
+            "std_ms": 1.2040273748772456,
+            "min_ms": 18.04450000054203,
+            "p50_ms": 19.131599998218007,
+            "p90_ms": 21.08766000746982,
+            "p95_ms": 21.820584995293757,
+            "p99_ms": 22.473573000752367,
+            "max_ms": 22.807900008047
+        },
+        "latency_by_threads": {
+            "1_threads": {
+                "mean_ms": 33.81333666814802,
+                "std_ms": 0.5789822764600765,
+                "min_ms": 33.16760000598151,
+                "p50_ms": 33.67955000430811,
+                "p90_ms": 34.430799989786465,
+                "p95_ms": 34.839724998164456,
+                "p99_ms": 35.6463669979712,
+                "max_ms": 35.845799997332506
+            },
+            "2_threads": {
+                "mean_ms": 29.76602999988245,
+                "std_ms": 0.9036300815070883,
+                "min_ms": 28.57179999409709,
+                "p50_ms": 29.461550002451986,
+                "p90_ms": 31.096220001927577,
+                "p95_ms": 31.532039996818636,
+                "p99_ms": 31.870220006385352,
+                "max_ms": 31.876600012765266
+            },
+            "4_threads": {
+                "mean_ms": 19.359573333349545,
+                "std_ms": 0.7082294559060701,
+                "min_ms": 18.65660000476055,
+                "p50_ms": 19.221950002247468,
+                "p90_ms": 19.741340006294195,
+                "p95_ms": 20.240624996222323,
+                "p99_ms": 21.914163995243143,
+                "max_ms": 22.513999996590428
+            }
+        },
+        "latency_vs_seqlen": {
+            "8": {
+                "mean_ms": 20.26583999977447,
+                "p95_ms": 22.48870499242912
+            },
+            "32": {
+                "mean_ms": 25.92180499996175,
+                "p95_ms": 28.460945009283023
+            },
+            "64": {
+                "mean_ms": 32.89098500026739,
+                "p95_ms": 36.3467050017789
+            },
+            "128": {
+                "mean_ms": 51.487314999394584,
+                "p95_ms": 56.9767799890542
+            }
+        },
+        "throughput_samples_sec": 73.96135696529095,
+        "quantized_int8": {
+            "available": true,
+            "size_mb_estimated": 132.4957733154297,
+            "accuracy": 0.9666666666666667,
+            "macro_f1": 0.9354838709677419,
+            "latency_end_to_end": {
+                "mean_ms": 26.279836000176147,
+                "std_ms": 3.0901156391537934,
+                "min_ms": 23.203799995826557,
+                "p50_ms": 25.576899999578018,
+                "p90_ms": 30.195790006837342,
+                "p95_ms": 31.416175002959783,
+                "p99_ms": 37.76161600166233,
+                "max_ms": 38.15440001199022
+            }
+        },
+        "predictions": [
+            {
+                "text": "what is the weather going to be like today",
+                "true_intent": "weather",
+                "predicted_intent": "weather",
+                "correct": true
+            },
+            {
+                "text": "set an alarm for 7 in the morning",
+                "true_intent": "alarm",
+                "predicted_intent": "alarm",
+                "correct": true
+            },
+            {
+                "text": "book me a flight to new york next friday",
+                "true_intent": "book_flight",
+                "predicted_intent": "book_flight",
+                "correct": true
+            },
+            {
+                "text": "i need to reserve a hotel room for two nights",
+                "true_intent": "book_hotel",
+                "predicted_intent": "book_hotel",
+                "correct": true
+            },
+            {
+                "text": "how much money is in my checking account",
+                "true_intent": "balance",
+                "predicted_intent": "balance",
+                "correct": true
+            },
+            {
+                "text": "transfer five hundred dollars to my savings",
+                "true_intent": "transfer",
+                "predicted_intent": "transfer",
+                "correct": true
+            },
+            {
+                "text": "play some music please",
+                "true_intent": "play_music",
+                "predicted_intent": "play_music",
+                "correct": true
+            },
+            {
+                "text": "skip to the next song",
+                "true_intent": "next_song",
+                "predicted_intent": "next_song",
+                "correct": true
+            },
+            {
+                "text": "tell me a joke",
+                "true_intent": "tell_joke",
+                "predicted_intent": "tell_joke",
+                "correct": true
+            },
+            {
+                "text": "what time is it right now",
+                "true_intent": "time",
+                "predicted_intent": "time",
+                "correct": true
+            },
+            {
+                "text": "start a timer for ten minutes",
+                "true_intent": "timer",
+                "predicted_intent": "timer",
+                "correct": true
+            },
+            {
+                "text": "what is the exchange rate for euros",
+                "true_intent": "exchange_rate",
+                "predicted_intent": "exchange_rate",
+                "correct": true
+            },
+            {
+                "text": "my credit card was declined at the store",
+                "true_intent": "card_declined",
+                "predicted_intent": "card_declined",
+                "correct": true
+            },
+            {
+                "text": "the airline lost my luggage",
+                "true_intent": "lost_luggage",
+                "predicted_intent": "lost_luggage",
+                "correct": true
+            },
+            {
+                "text": "remind me to call my mom tonight",
+                "true_intent": "reminder",
+                "predicted_intent": "reminder_update",
+                "correct": false
+            },
+            {
+                "text": "how can i improve my credit score",
+                "true_intent": "improve_credit_score",
+                "predicted_intent": "improve_credit_score",
+                "correct": true
+            },
+            {
+                "text": "what is the meaning of life",
+                "true_intent": "meaning_of_life",
+                "predicted_intent": "meaning_of_life",
+                "correct": true
+            },
+            {
+                "text": "are you a robot or a real person",
+                "true_intent": "are_you_a_bot",
+                "predicted_intent": "are_you_a_bot",
+                "correct": true
+            },
+            {
+                "text": "what is your name",
+                "true_intent": "what_is_your_name",
+                "predicted_intent": "what_is_your_name",
+                "correct": true
+            },
+            {
+                "text": "translate good morning into spanish",
+                "true_intent": "translate",
+                "predicted_intent": "translate",
+                "correct": true
+            },
+            {
+                "text": "how many calories are in a banana",
+                "true_intent": "calories",
+                "predicted_intent": "calories",
+                "correct": true
+            },
+            {
+                "text": "give me directions to the airport",
+                "true_intent": "directions",
+                "predicted_intent": "directions",
+                "correct": true
+            },
+            {
+                "text": "cancel my dinner reservation",
+                "true_intent": "cancel_reservation",
+                "predicted_intent": "cancel_reservation",
+                "correct": true
+            },
+            {
+                "text": "make a reservation at an italian restaurant",
+                "true_intent": "restaurant_reservation",
+                "predicted_intent": "accept_reservations",
+                "correct": false
+            },
+            {
+                "text": "flip a coin for me",
+                "true_intent": "flip_coin",
+                "predicted_intent": "flip_coin",
+                "correct": true
+            },
+            {
+                "text": "roll the dice",
+                "true_intent": "roll_dice",
+                "predicted_intent": "roll_dice",
+                "correct": true
+            },
+            {
+                "text": "how is the traffic on my way home",
+                "true_intent": "traffic",
+                "predicted_intent": "traffic",
+                "correct": true
+            },
+            {
+                "text": "freeze my account immediately",
+                "true_intent": "freeze_account",
+                "predicted_intent": "freeze_account",
+                "correct": true
+            },
+            {
+                "text": "i need to report my card as lost",
+                "true_intent": "report_lost_card",
+                "predicted_intent": "report_lost_card",
+                "correct": true
+            },
+            {
+                "text": "what is the gas mileage of my car",
+                "true_intent": "mpg",
+                "predicted_intent": "mpg",
+                "correct": true
+            }
+        ]
+    },
+    {
+        "model": "modernbert",
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.875,
+        "param_count_M": 149.720214,
+        "size_mb": 574.5825691223145,
+        "cold_start": {
+            "model_load_s": 0.5411354999960167,
+            "first_inference_ms": 53.2151000079466
+        },
+        "memory": {
+            "baseline_rss_mb": 363.33203125,
+            "peak_rss_mb": 1039.64453125,
+            "available": true
+        },
+        "latency_forward_cpu": {
+            "mean_ms": 60.60186099974089,
+            "std_ms": 3.3425017818162637,
+            "min_ms": 54.53599999600556,
+            "p50_ms": 60.14314999629278,
+            "p90_ms": 64.38392999698408,
+            "p95_ms": 65.84819999916363,
+            "p99_ms": 72.11751799986814,
+            "max_ms": 72.9706999991322
+        },
+        "latency_end_to_end": {
+            "mean_ms": 51.50460800039582,
+            "std_ms": 2.8293748940809715,
+            "min_ms": 47.21199999039527,
+            "p50_ms": 51.37359999935143,
+            "p90_ms": 54.00364999950398,
+            "p95_ms": 55.00098499687738,
+            "p99_ms": 60.834319999412386,
+            "max_ms": 65.13750000158325
+        },
+        "latency_by_threads": {
+            "1_threads": {
+                "mean_ms": 97.60211333341431,
+                "std_ms": 1.8591713035761537,
+                "min_ms": 95.6888000073377,
+                "p50_ms": 97.13279999414226,
+                "p90_ms": 98.79758000315633,
+                "p95_ms": 101.60839000673148,
+                "p99_ms": 103.9009470056044,
+                "max_ms": 104.03600000427105
+            },
+            "2_threads": {
+                "mean_ms": 79.4711199986826,
+                "std_ms": 2.134868549984103,
+                "min_ms": 74.74460000230465,
+                "p50_ms": 79.5704999982263,
+                "p90_ms": 82.14278999803355,
+                "p95_ms": 82.55815000229632,
+                "p99_ms": 83.79160499898717,
+                "max_ms": 84.24559999548364
+            },
+            "4_threads": {
+                "mean_ms": 56.95758999888009,
+                "std_ms": 3.9228783280766515,
+                "min_ms": 53.1901999929687,
+                "p50_ms": 55.14934999519028,
+                "p90_ms": 61.41614999942249,
+                "p95_ms": 62.96302999835461,
+                "p99_ms": 68.32214500158443,
+                "max_ms": 70.07940000039525
+            }
+        },
+        "latency_vs_seqlen": {
+            "8": {
+                "mean_ms": 62.83366500210832,
+                "p95_ms": 80.46047000243561
+            },
+            "32": {
+                "mean_ms": 70.09720000060042,
+                "p95_ms": 74.53384000327787
+            },
+            "64": {
+                "mean_ms": 95.4943650001951,
+                "p95_ms": 103.65952500651474
+            },
+            "128": {
+                "mean_ms": 146.479944998282,
+                "p95_ms": 157.55369999969844
+            }
+        },
+        "throughput_samples_sec": 26.863170399941556,
+        "quantized_int8": {
+            "available": true,
+            "size_mb_estimated": 254.0773162841797,
+            "accuracy": 0.9333333333333333,
+            "macro_f1": 0.8924731182795698,
+            "latency_end_to_end": {
+                "mean_ms": 76.56655200000387,
+                "std_ms": 11.690499815847422,
+                "min_ms": 63.62770000123419,
+                "p50_ms": 74.50170000083745,
+                "p90_ms": 86.01231999200536,
+                "p95_ms": 87.55853999537067,
+                "p99_ms": 117.51214700081609,
+                "max_ms": 143.24679999845102
+            }
+        },
+        "predictions": [
+            {
+                "text": "what is the weather going to be like today",
+                "true_intent": "weather",
+                "predicted_intent": "weather",
+                "correct": true
+            },
+            {
+                "text": "set an alarm for 7 in the morning",
+                "true_intent": "alarm",
+                "predicted_intent": "alarm",
+                "correct": true
+            },
+            {
+                "text": "book me a flight to new york next friday",
+                "true_intent": "book_flight",
+                "predicted_intent": "book_flight",
+                "correct": true
+            },
+            {
+                "text": "i need to reserve a hotel room for two nights",
+                "true_intent": "book_hotel",
+                "predicted_intent": "book_hotel",
+                "correct": true
+            },
+            {
+                "text": "how much money is in my checking account",
+                "true_intent": "balance",
+                "predicted_intent": "balance",
+                "correct": true
+            },
+            {
+                "text": "transfer five hundred dollars to my savings",
+                "true_intent": "transfer",
+                "predicted_intent": "transfer",
+                "correct": true
+            },
+            {
+                "text": "play some music please",
+                "true_intent": "play_music",
+                "predicted_intent": "play_music",
+                "correct": true
+            },
+            {
+                "text": "skip to the next song",
+                "true_intent": "next_song",
+                "predicted_intent": "next_song",
+                "correct": true
+            },
+            {
+                "text": "tell me a joke",
+                "true_intent": "tell_joke",
+                "predicted_intent": "tell_joke",
+                "correct": true
+            },
+            {
+                "text": "what time is it right now",
+                "true_intent": "time",
+                "predicted_intent": "time",
+                "correct": true
+            },
+            {
+                "text": "start a timer for ten minutes",
+                "true_intent": "timer",
+                "predicted_intent": "timer",
+                "correct": true
+            },
+            {
+                "text": "what is the exchange rate for euros",
+                "true_intent": "exchange_rate",
+                "predicted_intent": "exchange_rate",
+                "correct": true
+            },
+            {
+                "text": "my credit card was declined at the store",
+                "true_intent": "card_declined",
+                "predicted_intent": "card_declined",
+                "correct": true
+            },
+            {
+                "text": "the airline lost my luggage",
+                "true_intent": "lost_luggage",
+                "predicted_intent": "lost_luggage",
+                "correct": true
+            },
+            {
+                "text": "remind me to call my mom tonight",
+                "true_intent": "reminder",
+                "predicted_intent": "reminder_update",
+                "correct": false
+            },
+            {
+                "text": "how can i improve my credit score",
+                "true_intent": "improve_credit_score",
+                "predicted_intent": "improve_credit_score",
+                "correct": true
+            },
+            {
+                "text": "what is the meaning of life",
+                "true_intent": "meaning_of_life",
+                "predicted_intent": "meaning_of_life",
+                "correct": true
+            },
+            {
+                "text": "are you a robot or a real person",
+                "true_intent": "are_you_a_bot",
+                "predicted_intent": "are_you_a_bot",
+                "correct": true
+            },
+            {
+                "text": "what is your name",
+                "true_intent": "what_is_your_name",
+                "predicted_intent": "what_is_your_name",
+                "correct": true
+            },
+            {
+                "text": "translate good morning into spanish",
+                "true_intent": "translate",
+                "predicted_intent": "translate",
+                "correct": true
+            },
+            {
+                "text": "how many calories are in a banana",
+                "true_intent": "calories",
+                "predicted_intent": "calories",
+                "correct": true
+            },
+            {
+                "text": "give me directions to the airport",
+                "true_intent": "directions",
+                "predicted_intent": "directions",
+                "correct": true
+            },
+            {
+                "text": "cancel my dinner reservation",
+                "true_intent": "cancel_reservation",
+                "predicted_intent": "cancel_reservation",
+                "correct": true
+            },
+            {
+                "text": "make a reservation at an italian restaurant",
+                "true_intent": "restaurant_reservation",
+                "predicted_intent": "accept_reservations",
+                "correct": false
+            },
+            {
+                "text": "flip a coin for me",
+                "true_intent": "flip_coin",
+                "predicted_intent": "flip_coin",
+                "correct": true
+            },
+            {
+                "text": "roll the dice",
+                "true_intent": "roll_dice",
+                "predicted_intent": "roll_dice",
+                "correct": true
+            },
+            {
+                "text": "how is the traffic on my way home",
+                "true_intent": "traffic",
+                "predicted_intent": "traffic",
+                "correct": true
+            },
+            {
+                "text": "freeze my account immediately",
+                "true_intent": "freeze_account",
+                "predicted_intent": "freeze_account",
+                "correct": true
+            },
+            {
+                "text": "i need to report my card as lost",
+                "true_intent": "report_lost_card",
+                "predicted_intent": "report_lost_card",
+                "correct": true
+            },
+            {
+                "text": "what is the gas mileage of my car",
+                "true_intent": "mpg",
+                "predicted_intent": "mpg",
+                "correct": true
+            }
+        ]
+    }
+]

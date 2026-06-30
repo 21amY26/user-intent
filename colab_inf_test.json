@@ -1,0 +1,40 @@
+{
+    "total_tests": 1,
+    "models_used": [
+        "minilm",
+        "distilbert",
+        "modernbert"
+    ],
+    "tests": [
+        {
+            "test_id": 1,
+            "text": "I need to schedule an appointment with a dermatologist",
+            "models": {
+                "minilm": {
+                    "model_path": "./tmp/minilm",
+                    "size_mb": 87.57,
+                    "latency_ms": 110.03,
+                    "pred_id": 2,
+                    "confidence": 0.1958,
+                    "intent": "alarm"
+                },
+                "distilbert": {
+                    "model_path": "./tmp/distilbert",
+                    "size_mb": 256.55,
+                    "latency_ms": 283.64,
+                    "pred_id": 108,
+                    "confidence": 0.8039,
+                    "intent": "schedule_maintenance"
+                },
+                "modernbert": {
+                    "model_path": "./tmp/modernbert",
+                    "size_mb": 574.58,
+                    "latency_ms": 230.82,
+                    "pred_id": 108,
+                    "confidence": 0.9981,
+                    "intent": "schedule_maintenance"
+                }
+            }
+        }
+    ]
+}
